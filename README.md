@@ -21,7 +21,7 @@ pnpm install
 pnpm dev
 ```
 
-Open the provided localhost link http://localhost:<PORT>
+Open the provided localhost link `http://localhost:<PORT>`
 
 ## Tech Stack
 
